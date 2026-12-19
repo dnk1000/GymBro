@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GymBro Coach · Connect</title>
+<style>
+*{box-sizing:border-box}body{background:#111915;color:#f6f6ee;font:17px/1.5 system-ui,sans-serif;margin:0}
+main{margin:0 auto;max-width:510px;padding:clamp(24px,7vw,44px) 24px}header{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.06em}
+svg{width:38px;color:#c5fa74}h1{font-size:clamp(32px,9vw,46px);line-height:1.06;margin:44px 0 18px;letter-spacing:-.045em}
+p{color:#c4cec6}form{margin:28px 0 0}label{font-weight:650}input,button{display:block;width:100%;font:inherit;padding:14px;border-radius:12px;margin:8px 0 18px}
+input{background:#1d2922;border:1px solid #758679;color:white}button{border:0;background:#c5fa74;font-weight:720;color:#101914;cursor:pointer}
+:focus-visible{outline:3px solid #fcda86;outline-offset:3px}button:disabled{opacity:.6}#message{color:#fcda86}#unlink{color:white;background:#28382f}
+footer{margin-top:36px;padding-top:18px;border-top:1px solid #36463d;color:#a6b3aa;font-size:14px}a{color:#c5fa74}
+</style></head><body><main>
+<header><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4" aria-hidden="true"><path d="M3 20h34M7 13v14M13 8v24M27 8v24M33 13v14"/></svg>GYMBRO COACH</header>
+<h1 id="title">Connect GymBro</h1>
+<p id="intro">Link your account so ChatGPT can check your training history, log the sets you report and finish your workout.</p>
+<form id="link" hidden>
+<label for="email">GymBro email</label><input id="email" type="email" autocomplete="email" required placeholder="you@example.com">
+<div id="verify" hidden><p>In your email, press and hold the sign-in button and choose Copy Link. Paste the unopened link below. An email code works too.</p>
+<label for="code">Private link or code</label><input id="code" type="password" autocomplete="off" autocapitalize="off"></div>
+<button id="submit">Send sign-in email</button></form>
+<section id="ready" hidden><p>In ChatGPT, select <strong>GymBro Coach</strong> and try “I’m at the gym. Check my last workout first.”</p>
+<a href="https://gymbro-v15.vercel.app/" rel="noreferrer">Open GymBro</a>
+<button id="unlink">Disconnect GymBro</button></section>
+<p id="message" role="status"></p>
+<footer>Workouts stay in GymBro. This private connection keeps an encrypted session and recovery information. Never paste sign-in links or codes into chat.</footer>
+</main><script src="/ui.js"></script></body></html>
